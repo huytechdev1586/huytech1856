@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HuyTech Dev | Chia sẻ Apple ID & Thủ thuật Công nghệ</title>
+    <meta name="description"
+        content="Trang web chính thức của HuyTech Dev - Chia sẻ tài khoản Apple ID miễn phí, game bản quyền và thủ thuật iOS đỉnh cao.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="circuit-bg"></div>
+    <div class="glowing-orb"></div>
+
+    <header class="glass-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="HuyTech Dev Logo">
+                <span class="logo-text">HuyTech<span class="highlight">Dev</span></span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Trang Chủ</a>
+                <a href="#services" class="nav-link">Dịch Vụ</a>
+                <a href="#guide" class="nav-link">Hướng Dẫn</a>
+                <a href="#contact" class="nav-link">Liên Hệ</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text-wrapper">
+                    <h1 class="hero-title glitch" data-text="HuyTech Dev">HuyTech Dev</h1>
+                    <p class="hero-subtitle">Thế giới Công nghệ & Dịch vụ iOS <span class="gradient-text">Uy Tín</span>
+                    </p>
+                    <p class="hero-desc">Chuyên cung cấp giải pháp phần mềm, tài khoản Apple ID và dịch vụ mở khóa
+                        chuyên nghiệp.</p>
+                    <div class="hero-btns">
+                        <a href="#services" class="btn btn-primary">
+                            <i class="fas fa-concierge-bell"></i> Đặt Dịch Vụ
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-paper-plane"></i> Liên Hệ Ngay
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/banner.png" alt="HuyTech Dev Banner" class="hero-img floating">
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item glass-card">
+                    <i class="fas fa-users stat-icon"></i>
+                    <h3 class="stat-number">5K+</h3>
+                    <p class="stat-label">Khách Hàng</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <i class="fas fa-check-circle stat-icon"></i>
+                    <h3 class="stat-number">100%</h3>
+                    <p class="stat-label">Uy Tín</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <i class="fas fa-bolt stat-icon"></i>
+                    <h3 class="stat-number">24/7</h3>
+                    <p class="stat-label">Hỗ trợ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="ids-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Các <span class="highlight">Dịch Vụ</span> Hot</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="ids-grid">
+                    <!-- Service 1: Shadowrocket -->
+                    <div class="id-card glass-card">
+                        <div class="card-badge">HOT</div>
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="card-title">Apple ID Shadowrocket</h3>
+                        <p class="card-desc">Tài khoản tải Shadowrocket & App bản quyền chính chủ. Bảo hành trọn đời.
+                        </p>
+                        <button class="btn btn-glow w-100 get-id-btn" onclick="contactService('Shadowrocket')">
+                            Liên Hệ Mua
+                        </button>
+                    </div>
+
+                    <!-- Service 2: Premium Combo -->
+                    <div class="id-card glass-card">
+                        <div class="card-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="card-title">Combo Premium 10 in 1</h3>
+                        <p class="card-desc">Locket Gold, Spotify Premium, Youtube Premium... Tất cả trong một gói tiết
+                            kiệm.</p>
+                        <button class="btn btn-glow w-100 get-id-btn" onclick="contactService('Combo Premium')">
+                            Đăng Ký Ngay
+                        </button>
+                    </div>
+
+                    <!-- Service 3: Phone Repair -->
+                    <div class="id-card glass-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="card-title">Sửa Chữa Điện Thoại</h3>
+                        <p class="card-desc">Chuyên sửa chữa phần cứng, ép kính, thay pin các dòng iPhone/Android.</p>
+                        <button class="btn btn-glow w-100 get-id-btn" onclick="contactService('Repair')">
+                            Tư Vấn
+                        </button>
+                    </div>
+
+                    <!-- Service 4: Unlock Password -->
+                    <div class="id-card glass-card">
+                        <div class="card-badge new">VIP</div>
+                        <div class="card-icon">
+                            <i class="fas fa-unlock-alt"></i>
+                        </div>
+                        <h3 class="card-title">Phá Khóa Mật Khẩu</h3>
+                        <p class="card-desc">Xóa mật khẩu màn hình, iCloud, FRP cho Android & iOS nhanh chóng.</p>
+                        <button class="btn btn-glow w-100 get-id-btn" onclick="openUnlockModal()">
+                            Yêu Cầu Mở Khóa
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Unlock Password -->
+    <div id="unlockModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Dịch Vụ Phá Khóa</h2>
+
+            <div class="tab-container">
+                <button class="tab-btn active" onclick="switchTab('android')">Android</button>
+                <button class="tab-btn" onclick="switchTab('ios')">iOS (iPhone/iPad)</button>
+            </div>
+
+            <form id="unlockForm" class="unlock-form">
+                <input type="hidden" id="deviceType" name="deviceType" value="android">
+
+                <div class="form-group">
+                    <label>Họ và Tên</label>
+                    <input type="text" placeholder="Nhập họ tên của bạn" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Số Điện Thoại</label>
+                    <input type="tel" placeholder="Nhập số điện thoại" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email (nếu có)</label>
+                    <input type="email" placeholder="Nhập email">
+                </div>
+
+                <div class="form-group">
+                    <label>Dòng Máy Check</label>
+                    <input type="text" placeholder="Ví dụ: iPhone 14 Pro Max / Samsung S23..." required>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 status-check-btn">Gửi Yêu Cầu Hỗ Trợ</button>
+            </form>
+        </div>
+    </div>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.png" alt="HuyTech">
+                    <h3>HuyTech Dev</h3>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61586067947450&locale=vi_VN" target="_blank"
+                        class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/channel/UCiPI2edZOx5JHkphunF4V_g" target="_blank"
+                        class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/huytech.dev1856/" target="_blank" class="social-link"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@huytech.dev1856" target="_blank" class="social-link"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.threads.com/@huytech.dev1856?hl=vi" target="_blank" class="social-link"><i
+                            class="fas fa-at"></i></a> <!-- Threads icon placeholder -->
+                </div>
+                <p class="copyright">© 2024 HuyTech Dev. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>Đã sao chép thông tin tài khoản!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
